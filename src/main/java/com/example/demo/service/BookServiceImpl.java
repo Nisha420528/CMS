@@ -33,7 +33,7 @@ public class BookServiceImpl implements BookServc{
 	public List<Book> getAllBooks() {
 		// it will show all data on UI even we do soft delete.
 	//	return bookRepo.findAll();
-		
+		System.out.println("hello");
 		return bookRepo.findByActiveSW("Y");
 	}
 
